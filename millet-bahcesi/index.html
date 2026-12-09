@@ -315,213 +315,9 @@
       font-size: 0.95rem;
     }
     
-    /* Download Section */
-    .download-section {
-      /* Önceki #667eea -> #764ba2 gradyanında beyaz metin açık uçta 3.7:1'de
-         kalıyordu; koyulaştırılmış tonlarla her noktada AA (>=4.5:1). */
-      background: linear-gradient(135deg, #4c5fd5 0%, #6a3f99 100%);
-      padding: 60px 0;
-      color: white;
-    }
-
-    /* Genel .section-title (koyu lacivert) ve .section-subtitle (gri)
-       renkleri mor zeminde okunmuyordu. */
-    .download-section .section-title {
-      color: #ffffff;
-    }
-
-    .download-section .section-subtitle {
-      color: rgba(255, 255, 255, 0.92);
-    }
-    
-    .download-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 40px;
-      margin-top: 40px;
-    }
-    
-    .download-card {
-      background: rgba(255,255,255,0.1);
-      backdrop-filter: blur(10px);
-      border-radius: 20px;
-      padding: 40px;
-      text-align: center;
-      border: 1px solid rgba(255,255,255,0.2);
-      transition: all 0.3s ease;
-    }
-    
-    .download-card:hover {
-      transform: translateY(-5px);
-      background: rgba(255,255,255,0.15);
-    }
-    
-    .platform-icon {
-      width: 80px;
-      height: 80px;
-      margin: 0 auto 20px;
-      background: rgba(255,255,255,0.2);
-      border-radius: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.5rem;
-    }
-    
-    .download-card h3 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      margin-bottom: 15px;
-    }
-    
-    .download-card p {
-      font-size: 1rem;
-      opacity: 0.9;
-      margin-bottom: 25px;
-      line-height: 1.6;
-    }
-    
-    .qr-placeholder {
-      width: 150px;
-      height: 150px;
-      margin: 0 auto 20px;
-      background: rgba(255,255,255,0.9);
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #596a7a;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-    
-    .download-btn {
-      background: rgba(255,255,255,0.2);
-      color: white;
-      border: 2px solid rgba(255,255,255,0.3);
-      padding: 12px 30px;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1rem;
-      display: inline-block;
-      transition: all 0.3s ease;
-      cursor: pointer;
-      font-family: inherit;
-      outline: none;
-    }
-    
-    .download-btn:focus {
-      outline: 2px solid rgba(255,255,255,0.5);
-      outline-offset: 2px;
-    }
-    
-    .download-btn:hover {
-      background: rgba(255,255,255,0.3);
-      border-color: rgba(255,255,255,0.5);
-      transform: translateY(-2px);
-    }
-    
-    .download-btn.disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-    
-    .coming-soon {
-      font-size: 0.85rem;
-      opacity: 0.92;
-    }
-
-    .file-info {
-      margin-top: 10px;
-      opacity: 0.92;
-    }
-    
-    .file-info small {
-      font-size: 0.8rem;
-      margin-top: 10px;
-      font-style: italic;
-    }
-    
-    /* Footer */
-    .footer {
-      background: #2c3e50;
-      color: white;
-      padding: 40px 0;
-    }
-    
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 40px;
-      flex-wrap: wrap;
-    }
-    
-    .footer-info h4 {
-      color: #3498db;
-      margin-bottom: 15px;
-      font-size: 1.1rem;
-    }
-    
-    .team-info {
-      text-align: left;
-    }
-    
-    .team-info p {
-      margin: 8px 0;
-      opacity: 0.9;
-    }
-    
-    .footer-copyright {
-      text-align: right;
-    }
-    
-    .footer-copyright p {
-      margin: 5px 0;
-      opacity: 0.8;
-      font-size: 0.9rem;
-    }
-    
-    /* Loading Screen */
-    .loading-container {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      z-index: 9999;
-    }
-    
-    .loading-spinner {
-      width: 50px;
-      height: 50px;
-      border: 5px solid rgba(255,255,255,0.3);
-      border-top: 5px solid white;
-      border-radius: 50%;
-      animation: spin 1s linear infinite;
-    }
-    
-    .loading-text {
-      color: white;
-      font-size: 1.2rem;
-      margin-top: 20px;
-      text-align: center;
-    }
-    
-    @keyframes spin {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-    
     /* Responsive Design
        Telefonda harita ana içeriktir: kısa başlığın hemen altında neredeyse
-       tam ekran açılır; tanıtım, indirme ve özellikler haritanın altına iner. */
+       tam ekran açılır; tanıtım ve özellikler haritanın altına iner. */
     @media (max-width: 768px) {
       body {
         display: flex;
@@ -532,9 +328,8 @@
          ikinci bir başlık haritadan yer çalıyordu. */
       .header { display: none; }
       .map-section { order: 2; }
-      .download-section { order: 3; }
-      .features { order: 4; }
-      .footer { order: 5; }
+      .features { order: 3; }
+      .footer { order: 4; }
 
       .map-section {
         padding: 0;
@@ -581,30 +376,6 @@
 
       .section-title { font-size: 1.45rem; margin-bottom: 8px; }
       .section-subtitle { font-size: 0.9rem; margin-bottom: 18px; }
-
-      .download-section { padding: 28px 0; }
-
-      .download-grid {
-        grid-template-columns: 1fr;
-        gap: 14px;
-        margin-top: 0;
-      }
-
-      .download-card { padding: 20px 16px; }
-      .download-card:hover { transform: none; }
-
-      .platform-icon {
-        width: 48px;
-        height: 48px;
-        margin-bottom: 10px;
-      }
-
-      .platform-icon svg { width: 32px; height: 32px; }
-      .download-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
-      .download-card p { font-size: 0.88rem; margin-bottom: 14px; }
-
-      /* Telefonda QR'ı okutacak başka bir ekran yok; doğrudan buton yeterli. */
-      .qr-placeholder { display: none; }
 
       .features { padding: 28px 0; }
 
@@ -697,7 +468,7 @@
   </header>
 
   <!-- Features Section -->
-  <section class="features">
+  <section class="features" id="hakkinda">
     <div class="container">
       <p class="mobile-about">
         Nuh Naci Yazgan Üniversitesi tarafından geliştirilen bu uygulama, ziyaretçilere
@@ -762,7 +533,7 @@
         </div>
         <div id="flutter-map" class="map-frame"></div>
       </div>
-      <a class="scroll-hint" href="#indir">Uygulamayı indir ve proje hakkında ↓</a>
+      <a class="scroll-hint" href="#hakkinda">Proje hakkında ↓</a>
       
       <div class="info-cards">
         <div class="info-card">
@@ -782,75 +553,7 @@
         
         <div class="info-card">
           <h4>📱 Platform</h4>
-          <p>Android, iOS ve Web platformlarında çalışır</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Download Section -->
-  <section class="download-section" id="indir">
-    <div class="container">
-      <h2 class="section-title">Mobil Uygulamayı İndirin</h2>
-      <p class="section-subtitle">
-        Kayseri Millet Bahçesi harita uygulamasını mobil cihazınıza indirin ve her zaman yanınızda taşıyın
-      </p>
-      
-      <div class="download-grid">
-        <!-- Android APK -->
-        <div class="download-card">
-          <div class="platform-icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="#A4C639">
-              <path d="M17.523,15.3414c-0.5665,0-1.0233-0.4568-1.0233-1.0233s0.4568-1.0233,1.0233-1.0233 s1.0233,0.4568,1.0233,1.0233S18.0895,15.3414,17.523,15.3414z M6.477,15.3414c-0.5665,0-1.0233-0.4568-1.0233-1.0233 s0.4568-1.0233,1.0233-1.0233s1.0233,0.4568,1.0233,1.0233S7.0435,15.3414,6.477,15.3414z M12,2.8594 c-0.0896,0-0.1792,0.0224-0.2687,0.0672L6.5313,5.1875c-0.1791,0.0896-0.2687,0.2687-0.2687,0.4478v6.7031 c0,1.7911,1.4588,3.25,3.25,3.25h5.4375c1.7911,0,3.25-1.4589,3.25-3.25V5.6353c0-0.1791-0.0896-0.358-0.2687-0.4478 l-5.2-2.26C12.1792,2.8818,12.0896,2.8594,12,2.8594z"/>
-            </svg>
-          </div>
-          <h3>Android APK</h3>
-          <p>Android cihazlar için optimize edilmiş uygulama. Doğrudan APK dosyasını indirerek kurulum yapabilirsiniz.</p>
-          
-          <div class="qr-placeholder" id="androidQR">
-            <div class="qr-code-container">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=https%3A%2F%2Feisildak.github.io%2Ferol_isildak_webSite%2Fapp%2Fandroid%2Fnny-map.apk" 
-          alt="Android APK QR Kod" style="width: 100%; height: 100%; border-radius: 8px;">
-            </div>
-          </div>
-          
-          <a class="download-btn" 
-             id="androidDownloadBtn"
-             href="https://eisildak.github.io/erol_isildak_webSite/app/android/nny-map.apk" 
-             target="_blank" rel="noopener">
-            📥 Android APK İndir (v1.2.4)
-          </a>
-          <div class="file-info">
-            <small>📊 Dosya Boyutu: ~55MB | 📱 Android 7.0+</small>
-          </div>
-        </div>
-        
-        <!-- iOS IPA -->
-        <div class="download-card">
-          <div class="platform-icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="#000000">
-              <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/>
-            </svg>
-          </div>
-          <h3>iOS IPA</h3>
-          <p>iOS test sürümü (Ad Hoc). QR kodu iPhone kamerasıyla okutun, açılan sayfada Safari ile "Şimdi Yükle"ye dokunun.</p>
-          
-          <div class="qr-placeholder" id="iosQR">
-            <div class="qr-code-container">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=https%3A%2F%2Feisildak.github.io%2Ferol_isildak_webSite%2Finstall.html%3Fapp%3Dnny-map"
-          alt="iOS kurulum QR Kod" style="width: 100%; height: 100%; border-radius: 8px;">
-            </div>
-          </div>
-          
-          <a class="download-btn"
-             id="iosDownloadBtn"
-             href="https://eisildak.github.io/erol_isildak_webSite/install.html?app=nny-map"
-             target="_blank" rel="noopener">
-            📥 iOS'a Yükle (v1.2.4)
-          </a>
-          <div class="file-info">
-            <small>📱 iOS 15.0+ | Yalnızca geliştirici hesabına kayıtlı iPhone'lar</small>
-          </div>
+          <p>Mobil ve masaüstü tarayıcılarda çalışır</p>
         </div>
       </div>
     </div>
@@ -876,23 +579,6 @@
   </footer>
 
   <script>
-    // APK Download Function
-    function downloadAPK() {
-      // APK dosyasının doğrudan linkini buraya koyun
-      const apkUrl = 'https://eisildak.github.io/erol_isildak_webSite/app/android/nny-map.apk';
-      
-      // Alternatif olarak external link
-      // const apkUrl = 'https://your-direct-download-link.com/app-release.apk';
-      
-      const a = document.createElement('a');
-      a.href = apkUrl;
-      a.download = 'kayseri-millet-bahcesi.apk';
-      a.target = '_blank';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-    }
-    
     // Hide loading screen after 3 seconds regardless
     setTimeout(function() {
       document.getElementById('loading').style.display = 'none';
