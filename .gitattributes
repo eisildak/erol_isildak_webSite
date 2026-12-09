@@ -1,2 +1,1 @@
 app/Broadcaster-app-windows/BeaconBroadcaster.exe filter=lfs diff=lfs merge=lfs -text
-app/windows/*.exe filter=lfs diff=lfs merge=lfs -text
